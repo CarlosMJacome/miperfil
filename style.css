@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header{
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #00bfff;
+}
+
+main{
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.perfil{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.perfil img{
+    width: 220px;
+    border-radius: 10px;
+}
+
+.info h2{
+    margin-bottom: 15px;
+}
+
+.info p{
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.info ul{
+    margin-left: 20px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+
+    background: #222;
+    color: white;
+}
+
+.form-container{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario label{
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario textarea{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+.formulario button{
+    margin-top: 20px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #222;
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.formulario button:hover{
+    background: #00bfff;
+}
+
+@media(max-width: 768px){
+
+    .perfil{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .perfil img{
+        width: 180px;
+    }
+
+    nav a{
+        display: inline-block;
+        margin: 10px;
+    }
+
+}
